@@ -106,7 +106,7 @@ const Hero = () => {
             whileHover={{ scale: 1.05 }}
             transition={{ type: 'spring', stiffness: 300, damping: 20 }}
           >
-            <img src="/profile.jpg" alt="Sai Kiran" className="hero-image" onError={(e) => { e.target.src = 'https://via.placeholder.com/400?text=Sai+Kiran' }} />
+            <img src="/profile-pic-new.jpg" alt="Sai Kiran" className="hero-image" onError={(e) => { e.target.src = 'https://via.placeholder.com/400?text=Sai+Kiran' }} />
             <div className="glow-ring"></div>
           </motion.div>
         </motion.div>
