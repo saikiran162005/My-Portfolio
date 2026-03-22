@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { motion } from 'framer-motion';
+import { motion, AnimatePresence } from 'framer-motion';
 import { FaPaperPlane, FaGithub, FaLinkedin, FaEnvelope } from 'react-icons/fa';
 import { portfolioData } from '../data/portfolioData';
 import './Contact.css';
@@ -9,6 +9,7 @@ const { hero } = portfolioData;
 const Contact = () => {
   const [formData, setFormData] = useState({ name: '', email: '', message: '' });
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [showSuccess, setShowSuccess] = useState(false);
 
   const handleChange = (e) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
@@ -21,7 +22,8 @@ const Contact = () => {
     setTimeout(() => {
       setIsSubmitting(false);
       setFormData({ name: '', email: '', message: '' });
-      alert('Message sent successfully!');
+      setShowSuccess(true);
+      setTimeout(() => setShowSuccess(false), 3000);
     }, 1500);
   };
 
@@ -138,6 +140,18 @@ const Contact = () => {
               <span className="btn-text">{isSubmitting ? 'Sending...' : 'Send Message'}</span>
               <FaPaperPlane className={isSubmitting ? 'fly-away' : ''} />
             </motion.button>
+            <AnimatePresence>
+              {showSuccess && (
+                <motion.div 
+                  initial={{ opacity: 0, y: 10 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, scale: 0.9 }}
+                  style={{ textAlign: 'center', marginTop: '1.5rem', fontWeight: '600' }}
+                >
+                  <span className="text-gradient">Message sent successfully! ✨</span>
+                </motion.div>
+              )}
+            </AnimatePresence>
           </motion.form>
         </div>
       </div>

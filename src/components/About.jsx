@@ -42,18 +42,28 @@ const About = () => {
             whileHover={{ boxShadow: "0 15px 35px rgba(0,0,0,0.5)" }}
           >
             <div className="about-text">
-              <motion.p 
-                initial={{ opacity: 0, x: -20 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: 0.2, duration: 0.5 }}
-              >{about.description}</motion.p>
-              <motion.p
-                initial={{ opacity: 0, x: -20 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: 0.3, duration: 0.5 }}
-              >{about.description2}</motion.p>
+              {about.description.split('. ').map((sentence, index, arr) => (
+                <motion.p 
+                  key={`desc1-${index}`}
+                  initial={{ opacity: 0, x: -20 }}
+                  whileInView={{ opacity: 1, x: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: 0.2 + (index * 0.1), duration: 0.5 }}
+                >
+                  {sentence}{index !== arr.length - 1 ? '.' : ''}
+                </motion.p>
+              ))}
+              {about.description2.split('. ').map((sentence, index, arr) => (
+                <motion.p 
+                  key={`desc2-${index}`}
+                  initial={{ opacity: 0, x: -20 }}
+                  whileInView={{ opacity: 1, x: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: 0.4 + (index * 0.1), duration: 0.5 }}
+                >
+                  {sentence}{index !== arr.length - 1 ? '.' : ''}
+                </motion.p>
+              ))}
             </div>
             
             <div className="interests-container">
@@ -75,9 +85,9 @@ const About = () => {
                 {about.interests.map((interest, index) => (
                   <motion.div 
                     key={index} 
-                    className="interest-item"
+                    className="interest-item glass-card"
                     variants={itemVariants}
-                    whileHover={{ scale: 1.05, y: -5, backgroundColor: "rgba(255,255,255,0.1)" }}
+                    whileHover={{ scale: 1.05, y: -5, boxShadow: "0 0 20px rgba(59, 130, 246, 0.3)" }}
                     whileTap={{ scale: 0.95 }}
                   >
                     <div className="interest-dot"></div>

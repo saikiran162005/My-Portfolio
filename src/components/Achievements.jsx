@@ -59,11 +59,14 @@ const Achievements = () => {
               <motion.div 
                 className="timeline-content glass-card"
                 variants={itemVariants}
-                whileHover={{ scale: 1.02, x: 5, boxShadow: "0 10px 20px rgba(0,0,0,0.4)", borderColor: "rgba(255,255,255,0.2)" }}
+                whileHover={{ scale: 1.02, x: 5, boxShadow: "0 0 20px rgba(59, 130, 246, 0.4)", borderColor: "rgba(59, 130, 246, 0.5)" }}
                 transition={{ type: "spring", stiffness: 300, damping: 20 }}
               >
                 <h3 className="timeline-title">{achievement.title}</h3>
                 <p className="timeline-description">{achievement.description}</p>
+                {achievement.impact && (
+                  <p className="timeline-impact text-gradient" style={{marginTop: '0.8rem', fontWeight: '600'}}>Impact: {achievement.impact}</p>
+                )}
               </motion.div>
             </div>
           ))}

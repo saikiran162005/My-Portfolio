@@ -59,7 +59,7 @@ const Education = () => {
               <motion.div 
                 className="timeline-content glass-card"
                 variants={itemVariants}
-                whileHover={{ scale: 1.02, x: 5, boxShadow: "0 10px 20px rgba(0,0,0,0.4)", borderColor: "rgba(255,255,255,0.2)" }}
+                whileHover={{ scale: 1.02, x: 5, boxShadow: "0 0 20px rgba(59, 130, 246, 0.4)", borderColor: "rgba(59, 130, 246, 0.5)" }}
                 transition={{ type: "spring", stiffness: 300, damping: 20 }}
               >
                 <div style={{ display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: '10px' }}>
@@ -67,7 +67,7 @@ const Education = () => {
                   <span style={{ color: 'var(--accent-hover)', fontWeight: '500' }}>{edu.year}</span>
                 </div>
                 <h4 style={{ color: 'var(--text-primary)', marginBottom: '1rem', fontWeight: '500' }}>{edu.institution}</h4>
-                <p className="timeline-description">{edu.score}</p>
+                <div className="edu-score-badge">{edu.score}</div>
               </motion.div>
             </div>
           ))}

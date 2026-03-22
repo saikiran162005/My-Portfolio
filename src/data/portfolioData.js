@@ -13,10 +13,10 @@ export const portfolioData = {
   hero: {
     name: "B Sai Kiran",
     title: "Computer Science Student | Machine Learning Enthusiast",
-    description: "Passionate about AI, machine learning, and finding data-driven solutions to real-world problems.",
+    description: "I build machine learning systems that turn raw data into actionable insights.",
     typewriter: [
       "Machine Learning Enthusiast",
-      "Data Analytics Learner",
+      "Data Analyst",
       "Problem Solver",
       "Software Developer"
     ],
@@ -51,7 +51,8 @@ export const portfolioData = {
       { name: "MS Excel", level: 85 },
       { name: "Power BI", level: 80 },
       { name: "MySQL", level: 75 },
-      { name: "VS Code", level: 90 }
+      { name: "VS Code", level: 90 },
+      { name: "GitHub", level: 80 }
     ],
     soft: ["Active Listening", "Team Collaboration", "Initiative Taking"]
   },
@@ -113,6 +114,7 @@ export const portfolioData = {
       id: 1,
       title: "Top 10 ranking in Smart India Hackathon",
       description: "Developed a Smart Attendance Management System that automated attendance tracking using technology.",
+      impact: "Reduced attendance recording time and streamlined campus monitoring.",
       date: "Mar 2025"
     }
   ],

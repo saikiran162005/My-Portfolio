@@ -64,12 +64,15 @@ const Certificates = () => {
               style={{ textDecoration: 'none', color: 'inherit' }}
             >
               <div className="cert-image-placeholder relative overflow-hidden">
-                <motion.span
-                  className="cert-img-text"
-                  initial={{ scale: 0.8 }}
-                  whileInView={{ scale: 1 }}
-                  transition={{ type: "spring", bounce: 0.5 }}
-                ><FaAward size={64} color="rgba(255,255,255,0.05)" /></motion.span>
+                <div className="cert-gradient-badge">
+                  <motion.span
+                    initial={{ scale: 0.8 }}
+                    whileInView={{ scale: 1 }}
+                    transition={{ type: "spring", bounce: 0.5 }}
+                  >
+                    <FaAward size={48} color="#fff" />
+                  </motion.span>
+                </div>
                 <div className="cert-overlay">
                 </div>
               </div>

@@ -54,8 +54,8 @@ const Projects = () => {
               variants={cardVariants}
               whileHover={{ 
                 y: -15, 
-                boxShadow: "0 20px 40px rgba(0,0,0,0.6)",
-                borderColor: "rgba(255,255,255,0.2)"
+                boxShadow: "0 0 30px rgba(59, 130, 246, 0.4)",
+                borderColor: "rgba(59, 130, 246, 0.5)"
               }}
               transition={{ type: "spring", stiffness: 200, damping: 20 }}
             >
@@ -69,7 +69,7 @@ const Projects = () => {
                         href={project.link} target="_blank" rel="noreferrer" className="project-link-icon"
                       >
                         <FaGithub size={22} />
-                        <span>Code</span>
+                        <span>View Code</span>
                       </motion.a>
 
                   </div>

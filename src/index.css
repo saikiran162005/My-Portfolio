@@ -136,8 +136,8 @@ body {
 
 .btn-primary:hover {
   background: var(--accent-hover);
-  box-shadow: 0 0 20px var(--primary-glow);
-  transform: translateY(-2px);
+  box-shadow: 0 0 25px var(--primary-glow), inset 0 0 10px rgba(255,255,255,0.2);
+  transform: translateY(-2px) scale(1.02);
 }
 
 .btn-outline {
@@ -159,7 +159,8 @@ body {
 .btn-outline:hover {
   background: var(--glass-bg);
   border-color: var(--text-primary);
-  transform: translateY(-2px);
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
 }
 
 /* Background Animations */
