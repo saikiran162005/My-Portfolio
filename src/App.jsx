@@ -10,7 +10,6 @@ import Achievements from './components/Achievements';
 import Education from './components/Education';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
-import CustomCursor from './components/CustomCursor';
 
 function App() {
   const { scrollYProgress } = useScroll();
@@ -22,7 +21,6 @@ function App() {
 
   return (
     <div className="app-container">
-      <CustomCursor />
       
       {/* Scroll Progress Bar */}
       <motion.div

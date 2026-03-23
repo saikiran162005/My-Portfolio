@@ -95,10 +95,10 @@ const Hero = () => {
             <Link to="projects" smooth={true} duration={500} offset={-80} className="btn-gradient" href="#projects">
               View Projects
             </Link>
-            <Link to="contact" smooth={true} duration={500} offset={-80} className="btn-outline" href="#contact">
+            <Link to="contact" smooth={true} duration={500} offset={-80} className="btn-gradient" href="#contact">
               Contact Me
             </Link>
-            <a href={hero.socials.resume} target="_blank" rel="noreferrer" className="btn-outline">
+            <a href={hero.socials.resume} target="_blank" rel="noreferrer" className="btn-gradient">
               Download Resume
             </a>
           </motion.div>

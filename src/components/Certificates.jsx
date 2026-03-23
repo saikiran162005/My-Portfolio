@@ -64,16 +64,16 @@ const Certificates = () => {
               style={{ textDecoration: 'none', color: 'inherit' }}
             >
               <div className="cert-image-placeholder relative overflow-hidden">
-                <div className="cert-gradient-badge">
-                  <motion.span
-                    initial={{ scale: 0.8 }}
-                    whileInView={{ scale: 1 }}
-                    transition={{ type: "spring", bounce: 0.5 }}
-                  >
-                    <FaAward size={48} color="#fff" />
-                  </motion.span>
+                <div className="cert-watermark">
+                  {cert.title.includes('Object Oriented') ? 'OOPS' :
+                   cert.title.includes('Data Structures') ? 'DSA' :
+                   cert.title.includes('Python') ? 'PY' :
+                   cert.title.includes('SQL') ? 'SQL' :
+                   cert.title.includes('Java') ? 'JAVA' :
+                   cert.title.includes('Responsive Web') ? 'RWD' : 'CERT'}
                 </div>
-                <div className="cert-overlay">
+                
+                <div className="cert-overlay" style={{ zIndex: 3 }}>
                 </div>
               </div>
               
